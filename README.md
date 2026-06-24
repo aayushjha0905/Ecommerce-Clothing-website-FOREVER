@@ -1,12 +1,10 @@
+🛍️ E‑Commerce "FOREVER CLOTHING" Web Application.
+
 👨‍💻 About the Developer
 
 I am Ayush Jha, a BCA student passionate about Full‑Stack Web Development and building real‑world industry‑level projects.
 
 This project reflects my journey towards becoming a skilled Software Developer.
-
-
-🛍️ E‑Commerce "FOREVER CLOTHING" Web Application
-
 A full‑stack E‑Commerce platform built as part of my BCA journey, showcasing my hands‑on skills in modern web development. This project includes a customer‑facing store and an admin management dashboard..
 
 
